@@ -19,7 +19,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0168"}, "freq": 1, "filter": { "to": 2013 },
   "signals": [
-    {"id": "CHEROKEE_OIL_TEMEPRATURE", "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Oil temperature"}
+    {"id": "CHEROKEE_OIL_TEMEPRATURE", "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0198"}, "freq": 1, "filter": { "to": 2013 },
   "signals": [
@@ -43,7 +43,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03BC"}, "freq": 30, "filter": { "to": 2013 },
   "signals": [
-    {"id": "CHEROKEE_ODO", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "CHEROKEE_ODO", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "043B"}, "freq": 30, "filter": { "to": 2013 },
   "signals": [
@@ -55,7 +55,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1935"}, "freq": 5, "filter": { "to": 2013 },
   "signals": [
-    {"id": "CHEROKEE_INT_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature"}
+    {"id": "CHEROKEE_INT_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 30, "filter": { "to": 2013 },
   "signals": [
@@ -95,7 +95,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "5C"}, "freq": 5, "filter": { "to": 2013 },
   "signals": [
-    {"id": "CHEROKEE_ATF_T_7E1", "path": "Transmission", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "CHEROKEE_ATF_T_7E1", "path": "Transmission", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "04FE"}, "freq": 5, "filter": { "to": 2013 },
   "signals": [
@@ -107,7 +107,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "5043"}, "freq": 5, "filter": { "to": 2013 },
   "signals": [
-    {"id": "CHEROKEE_ATF_T_7E1_2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "CHEROKEE_ATF_T_7E1_2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "5503"}, "freq": 0.25, "filter": { "to": 2013 },
   "signals": [
@@ -119,7 +119,7 @@
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "1000"}, "freq": 1,
   "signals": [
-    {"id": "CHEROKEE_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
+    {"id": "CHEROKEE_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "cmd": {"22": "1002"}, "freq": 30, "dbgfilter": { "to": 2013, "years": [2015, 2018, 2020, 2021, 2022] },
   "signals": [
@@ -199,7 +199,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "cmd": {"22": "04FE"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2018, 2020, 2021, 2022] },
   "signals": [
-    {"id": "CHEROKEE_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "CHEROKEE_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "cmd": {"22": "051A"}, "freq": 0.25, "dbgfilter": { "to": 2013, "years": [2021, 2022] },
   "signals": [
