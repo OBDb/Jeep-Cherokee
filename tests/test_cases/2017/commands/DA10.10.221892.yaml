@@ -1,0 +1,5 @@
+command_id: DA10.10.221892
+test_cases:
+- expected_values:
+    CHEROKEE_KNOCK_V_CYL_2_RAW: 4095
+  response: 18DAF110056218920FFF
