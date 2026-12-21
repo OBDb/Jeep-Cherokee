@@ -1,0 +1,14 @@
+command_id: DA10.10.221845
+test_cases:
+- expected_values:
+    CHEROKEE_CANISTER_CHG: 34.4
+  response: 18DAF110056218450158
+- expected_values:
+    CHEROKEE_CANISTER_CHG: 58.6
+  response: 18DAF11005621845024A
+- expected_values:
+    CHEROKEE_CANISTER_CHG: 59
+  response: 18DAF11005621845024E
+- expected_values:
+    CHEROKEE_CANISTER_CHG: 62.5
+  response: 18DAF110056218450271

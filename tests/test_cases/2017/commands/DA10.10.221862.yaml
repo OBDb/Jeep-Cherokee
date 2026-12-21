@@ -1,0 +1,5 @@
+command_id: DA10.10.221862
+test_cases:
+- expected_values:
+    CHEROKEE_THROTTLE_BODY_OPENING: 0
+  response: 18DAF110056218620000

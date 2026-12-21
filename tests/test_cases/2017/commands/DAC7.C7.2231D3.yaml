@@ -1,0 +1,8 @@
+command_id: DAC7.C7.2231D3
+test_cases:
+- expected_values:
+    CHEROKEE_TP_RL_2: 2.367
+  response: 18DAF1C7056231D3093F
+- expected_values:
+    CHEROKEE_TP_RL_2: 2.503
+  response: 18DAF1C7056231D309C7

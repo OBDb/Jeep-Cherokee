@@ -1,0 +1,11 @@
+command_id: DA10.10.22192B
+test_cases:
+- expected_values:
+    CHEROKEE_CRUISE_CTRL_TGT_RAW: 64002
+  response: 18DAF1100562192BFA02
+- expected_values:
+    CHEROKEE_CRUISE_CTRL_TGT_RAW: 64760
+  response: 18DAF1100562192BFCF8
+- expected_values:
+    CHEROKEE_CRUISE_CTRL_TGT_RAW: 64833
+  response: 18DAF1100562192BFD41

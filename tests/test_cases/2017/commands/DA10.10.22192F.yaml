@@ -1,0 +1,5 @@
+command_id: DA10.10.22192F
+test_cases:
+- expected_values:
+    CHEROKEE_AC_P_DA10: 0
+  response: 18DAF1100562192F0000
